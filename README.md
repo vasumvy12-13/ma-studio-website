@@ -67,3 +67,8 @@ Open `index.html` in a text editor (VS Code or Notepad) and search for the text 
 - Reviews are real Google reviews, quoted word for word (some shortened).
 - Videos have no sound, loop, and have picture-in-picture turned off. Each one plays only while it's on screen.
 - Phones load lighter copies of the videos (the files ending in `-m.mp4`). If you replace a video, replace its `-m.mp4` copy too.
+
+## How updates go live
+
+- This folder is the GitHub repo `ma-studio-website`. Netlify publishes the site from its `main` branch automatically, about a minute after each change. No drag and drop needed.
+- Netlify's free plan only builds private-repo changes made under a Netlify team member's GitHub account, so changes are saved under the owner's GitHub account (vasumvy12-13).
