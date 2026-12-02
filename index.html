@@ -678,6 +678,43 @@ section.band.close.video-band{padding:96px 0 28px}
 }
 /* the band has its own Book buttons, so the sticky phone bar steps aside while it is on screen */
 .phonebar.show.over-band{transform:translateY(110%)}
+
+/* Book Online band, round 2: sits higher and leaves clear room under the slogan, measured against real
+   browser windows (Chrome toolbars, Windows taskbar, phone address bars). */
+section.band.close.video-band{padding:84px 0 40px}
+@media (min-width:1181px){
+  .reel-frame{width:min(100%,calc(max(220px,100vh - 270px) * .5625));width:min(100%,calc(max(220px,100svh - 270px) * .5625))}
+  .video-band .slogan{font-size:clamp(28px,2.6vw,44px);margin-top:18px}
+  .video-band .slogan-text>span{display:inline}
+}
+@media (min-width:901px) and (max-width:1180px) and (orientation:landscape){
+  .reel-frame{width:min(100%,calc(max(220px,100vh - 270px) * .5625));width:min(100%,calc(max(220px,100svh - 270px) * .5625))}
+  .video-band .slogan{font-size:clamp(26px,3vw,36px);margin-top:18px}
+}
+@media (min-width:901px) and (max-height:720px){
+  .reel-copy h2{font-size:clamp(32px,3vw,44px)}
+  .reel-copy .lede{font-size:16px;margin:12px auto 16px}
+  .reel-copy .hero-row{gap:8px}
+  .reel-copy .hero-row .btn{min-height:44px}
+}
+@media (min-width:901px) and (max-height:620px){
+  .reel-copy .lede{display:none}
+  .reel-copy .hero-row{margin-top:16px}
+}
+@media (max-width:1180px) and (orientation:portrait),(max-width:900px){
+  section.band.close.video-band{padding:84px 0 36px}
+  .reel-frame{width:min(100%,calc(max(200px,100vh - 540px) * .5625));width:min(100%,calc(max(200px,100svh - 540px) * .5625))}
+}
+@media (max-width:700px){
+  section.band.close.video-band{padding:80px 0 28px}
+  .reel-frame{width:min(100%,calc(max(150px,100vh - 520px) * .5625));width:min(100%,calc(max(150px,100svh - 520px) * .5625))}
+}
+@media (max-width:700px) and (max-height:760px){
+  .reel-frame{width:min(100%,calc(max(150px,100vh - 470px) * .5625));width:min(100%,calc(max(150px,100svh - 470px) * .5625))}
+  .reel-copy .lede{display:none}
+  .reel-copy .hero-row{margin-top:12px}
+  .reel-tag{margin-top:8px}
+}
 </style>
 </head>
 <body>
