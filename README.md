@@ -71,4 +71,4 @@ Open `index.html` in a text editor (VS Code or Notepad) and search for the text 
 ## How updates go live
 
 - This folder is the GitHub repo `ma-studio-website`. Netlify publishes the site from its `main` branch automatically, about a minute after each change. No drag and drop needed.
-- Netlify's free plan only builds private-repo changes made under a Netlify team member's GitHub account, so changes are saved under the owner's GitHub account (vasumvy12-13).
+- The repo is public so Netlify's free plan builds every change. It holds only the website files, nothing private. Never add passwords or keys here.
